@@ -12,3 +12,4 @@ You can have a closer look on the development process of Mafia:TCoS via this wik
 4. " What can be done within almost 3 months ? What may not be done? " questions asked and discussed.
 5. Group was totally energetic and respectful to each other.
 6. All members were attended the meeting.
+7. The group has scheduled to meet on Tuesday(21 Feb) too.
