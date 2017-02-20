@@ -10,6 +10,6 @@ You can have a closer look on the development process of Mafia:TCoS via this wik
 2. Requirement Analysis and mockups of the game screens have been sketched(alpha version).
 3. Feauture set of the game have been determined and spoken.
 4. " What can be done within almost 3 months ? What may not be done? " questions asked and discussed.
-5. Group was totally energetic and respectful to each other.
+5. The group was totally energetic and respectful to each other.
 6. All members were attended the meeting.
-7. The group has scheduled to meet on Tuesday(21 Feb) too.
+7. The next meeting will be on Tuesday(21 Feb).
