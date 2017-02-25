@@ -11,3 +11,8 @@ You can have a closer look on the development process of Mafia:TCoS via this wik
 5. The group was totally energetic and respectful to each other.
 6. All members were attended the meeting.
 7. The next meeting will be on Tuesday(21 Feb).
+
+### Meeting | 21 February 2017 | Key Notes
+1.
+2.
+3.
