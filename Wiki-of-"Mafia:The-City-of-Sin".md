@@ -13,14 +13,19 @@ You can have a closer look on the development process of Mafia:TCoS via this wik
 7. The next meeting will be on Tuesday(21 Feb).
 
 ### Meeting | 21 February 2017 | Key Notes
-1.
-2.
+1. Group has decided the distribution of Analysis Report Part1 sections between its members.
+2. Group mostly help each other's assigned sections
 3.
 
 ###Virtual Meetings before the Analysis Report Part1 Deadline
-1.
-2.
-3.
+
+1. Group mostly help each other's assigned sections. There were some great team-work applications.
+
+2. Melis mostly wrote the Overview part, explain the Game and helped the Use Case Models. Gökcan wrote the Introduction, Functional Requirements, Pseudo-functional Requirements and helped the Non-Functional Requirements. Gökberk's main job was the Use Case Models, he wrote the most of the Use Cases; Melis and Gökcan reviewed and improved the Gökberk's work. Sinan's main job was to help Melis on Overview part and wrote the Non-Functional requirements. 
+
+3. All group members review others' parts, added-subtracted phrases.
+
+4. The group was totally respectful, tolerant and helpful to each other.
 
 ### Meeting | 3 March 2017 | Key Notes
 1.
