@@ -2,7 +2,7 @@ You can have a closer look on the development process of Mafia:TCoS via this wik
 
 ## Analysis & Design Process
 
-### Meeting | 20 February 2017 | Key Notes
+## Meeting | 20 February 2017 | Key Notes
 
 1. User experience and use cases of the Mafia:TCoS have been spoken during the meeting hours.
 2. Requirement Analysis and mockups of the game screens have been sketched(alpha version).
