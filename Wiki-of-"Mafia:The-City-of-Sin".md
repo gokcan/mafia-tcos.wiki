@@ -12,13 +12,13 @@ You can have a closer look on the development process of Mafia:TCoS via this wik
 6. All members were attended the meeting.
 7. The next meeting will be on Tuesday(21 Feb).
 
-### Meeting | 21 February 2017 | Key Notes
+## Meeting | 21 February 2017 | Key Notes
 
 1. Group has decided the distribution of Analysis Report Part1 sections between its members.
 
 2. Some questions related to Game Mechanics and Designs have been asked and discussed.
 
-###Virtual Meetings before the Analysis Report Part1 Deadline
+## Virtual Meetings before the Analysis Report Part1 Deadline
 
 1. Group mostly help each other's assigned sections. There were some great team-work applications.
 
