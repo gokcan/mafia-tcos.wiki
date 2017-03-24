@@ -37,3 +37,8 @@ You can have a closer look on the development process of Mafia:TCoS via this wik
 1.
 2.
 3.
+
+### System Design Report Part 1 Meetings | 22-25 March 2017 | Key Notes
+1.
+2.
+3.
