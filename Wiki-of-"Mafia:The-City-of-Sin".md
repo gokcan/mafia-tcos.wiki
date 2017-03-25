@@ -46,7 +46,7 @@ the Mafia:TCoS. Everybody started to think and research on that topic.
 
 3- Melis first approached Gökcan's proposal carefully, she spends her almost 1-2 days for that, and eventually approved the proposed idea and helped to improve it further. Gökberk and Sinan is also approved the idea.
 
-4- Group members do further researches on System Design & MVC & Client-Server & RESTful Services & System Design Principles topics.
+4- Group members did further researches on System Design & MVC & Client-Server & RESTful Services & System Design Principles topics.
 
 5- Group members shared the work among each other.
 
