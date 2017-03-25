@@ -42,7 +42,7 @@ You can have a closer look on the development process of Mafia:TCoS via this wik
 1- The project members have been discussed the software architectural style of 
 the Mafia:TCoS. Everybody started to think and research on that topic.
 
-2- Gökcan proposes a long list of how can our System be designed. He proposes a Client/Server architecture which its Client uses a embedded MVC and the Server is actually a RESTful Service which returns JSON response to Client.
+2- Gökcan proposes a long list of how can our System be designed. He proposes a Client/Server architecture which its Client uses an embedded MVC and the Server is actually a RESTful Service which returns JSON response to Client.
 
 3- Melis first approached Gökcan's proposal carefully, she spends her almost 1-2 days and eventually approved the proposed idea :) Gökberk and Sinan is also approved the idea.
 
