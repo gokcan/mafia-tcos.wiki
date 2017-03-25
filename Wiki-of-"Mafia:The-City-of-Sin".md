@@ -48,7 +48,7 @@ the Mafia:TCoS. Everybody started to think and research on that topic.
 
 4- Group members did further researches on System Design & MVC & Client-Server & RESTful Services & System Design Principles topics.
 
-5- Group members shared the work among each other.
+5- Group members distirubuted the work-load among each other.
 
 6- All group members have done their work which they are responsible from. 
 
