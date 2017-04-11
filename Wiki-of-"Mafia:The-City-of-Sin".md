@@ -38,7 +38,7 @@ You can have a closer look on the development process of Mafia:TCoS via this wik
 2.
 3.
 
-### System Design Report Part 1 Meetings | 22-25 March 2017 | Key Notes
+### High Level System Design Report Meetings | 22-25 March 2017 | Key Notes
 1- The project members have been discussed the software architectural style of 
 the Mafia:TCoS. Everybody started to think and research on that topic.
 
@@ -53,3 +53,7 @@ the Mafia:TCoS. Everybody started to think and research on that topic.
 6- All group members have done their work which they are responsible from. 
 
 7- All group members were totally respectful, tolerant and helpful to each other.
+
+### Low Level System Design Report Meetings | 07-08 April 2017 | Key Notes
+
+1-
