@@ -57,3 +57,13 @@ the Mafia:TCoS. Everybody started to think and research on that topic.
 ### Low Level System Design Report Meetings | 07-08 April 2017 | Key Notes
 
 1- The project members have been discussed the final software design of the game. Everybody started to think and research on that topic.
+
+2- Melis mainly worked on the design of Controller, View and Model subsystems and prepared class diagram drafts for the group discussion. Gökcan further developed his proposal and prepared drafts for the Network and Controller subsystems.
+
+3- Group members distributed the work-load among each other after a detailed second discussion.
+
+4- Gökcan mostly worked on the Network subsystem; explained the general structure of it, prepared the class diagram, explained the class interface and provided a detailed discussion for the trade-offs. Melis prepared the class diagrams of Controller, View and Model subsystems, briefly explained them, wrote the class interface sections for these subsystems and provided information for the pattern usage. Sinan mostly worked on the explanation of class interfaces. Gökberk's main work was the View subsystem, he explained the subsystem briefly and worked on its class interface.
+
+5- All group members have done their work which they are responsible from. 
+
+6- All group members were totally respectful, tolerant and helpful to each other.
