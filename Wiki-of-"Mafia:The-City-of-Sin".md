@@ -56,4 +56,4 @@ the Mafia:TCoS. Everybody started to think and research on that topic.
 
 ### Low Level System Design Report Meetings | 07-08 April 2017 | Key Notes
 
-1-
+1- The project members have been discussed the final software design of the game. Everybody started to think and research on that topic.
