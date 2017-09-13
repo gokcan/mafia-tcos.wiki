@@ -48,7 +48,7 @@ the Mafia:TCoS. Everybody started to think and research on that topic.
 
 1- The project members have been discussed the final software design of the game. Everybody started to think and research on that topic.
 
-2- Gökcan developed his proposal and prepared drafts for the Modal,View,Network and Controller subsystems.
+2- Gökcan and Melis developed their proposal and prepared drafts for the Modal,View,Network and Controller subsystems.
 
 3- Group members distributed the work-load among each other after a detailed second discussion.
 
